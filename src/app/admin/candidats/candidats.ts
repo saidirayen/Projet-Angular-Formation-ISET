@@ -21,7 +21,7 @@ export class Candidats implements OnInit {
   }
 
   delete(id: number){
-    if (confirm('Supprimer ce candidat ?')) {
+    if(confirm('Supprimer ce candidat?')) {
       this.dataSvc.deleteCandidat(id);
     }
   }
